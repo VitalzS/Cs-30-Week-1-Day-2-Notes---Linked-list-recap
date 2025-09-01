@@ -1,0 +1,54 @@
+//linkedList.h
+class LinkedList {
+public: 
+  LinkedList(); // constructor
+  void addtofront(std::string v);
+  void addtorear(std:: string v);
+  void deleteItem(std:: string v);
+
+  bool findItem(std:: string v);
+  void printItem(std:: string v);
+
+  ~ LinkedList
+
+  private:
+  Node * head; //points to begining
+
+//LinkedList.cpp -------------------------------------------------
+//COnstructor
+LinkedList::LinkedList() {
+  head = nullptr;
+
+  //print the items
+  void LinkedList::rintItems() {
+    Node * p = head;
+    while(p!= nullptr){
+      cout << p-> value << endl;
+      p = p->next;
+  }
+  //add to front
+  void LinkedList:: addtofront(string v) {
+    Node *n = new Node;
+    n-> value = v;
+    n-> next = head;
+    haed = h;
+  }
+
+  //add to rear
+  void LinkedList::addtorear(string v) {
+  if (head == nullptr) {
+    addtofront(v);
+
+  else{
+    Node * p = new node;
+    while (p-> next != nullptr) {
+      p = p->nextt;
+    }
+    Node * n = newnode;
+    n->value = v;
+    p->next = n;
+    n->next = nullptr;
+  }
+}
+
+    
